@@ -1,3 +1,4 @@
+// hii adding documentation to the file 
 class Product {
 constructor(name, price) {
 this.name = name;
